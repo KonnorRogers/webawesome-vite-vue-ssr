@@ -1,8 +1,5 @@
 import { createSSRApp } from 'vue'
 
-import "./style.css"
-import "@awesome.me/webawesome/dist/styles/webawesome.css"
-
 import App from './App.vue'
 
 // SSR requires a fresh app instance per request, therefore we export a function
