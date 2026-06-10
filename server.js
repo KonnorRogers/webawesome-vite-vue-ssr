@@ -32,6 +32,22 @@ if (!isProduction) {
   app.use(base, sirv('./dist/client', { extensions: [] }))
 }
 
+// Serve Web Awesome's stylesheet bundle (and its @import-ed siblings) as raw CSS.
+// Mounting the whole styles dir lets the browser resolve the nested @imports.
+app.use(
+  '/assets/webawesome',
+  express.static('node_modules/@awesome.me/webawesome', {
+    extensions: [],
+  }),
+)
+
+app.use(
+  '/assets',
+  express.static('public/assets', {
+    extensions: [],
+  }),
+)
+
 // Serve HTML
 app.use('*all', async (req, res) => {
   try {
@@ -51,7 +67,7 @@ app.use('*all', async (req, res) => {
       render = (await import('./dist/server/entry-server.js')).render
     }
 
-    const { stream } = render(url)
+    const { stream } = await render(url)
 
     const [htmlStart, htmlEnd] = template.split('<!--app-html-->')
 

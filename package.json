@@ -11,6 +11,8 @@
     "preview": "cross-env NODE_ENV=production node server"
   },
   "dependencies": {
+    "@awesome.me/webawesome": "^3.8.0",
+    "@lit-labs/ssr": "^4.1.0",
     "compression": "^1.8.1",
     "express": "^5.2.1",
     "sirv": "^3.0.2",
