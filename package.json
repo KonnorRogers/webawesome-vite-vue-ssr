@@ -11,21 +11,21 @@
     "preview": "cross-env NODE_ENV=production node server"
   },
   "dependencies": {
-    "@awesome.me/webawesome": "^3.8.0",
+    "@awesome.me/webawesome": "^3.11.0",
     "@lit-labs/ssr": "^4.1.0",
     "compression": "^1.8.1",
     "express": "^5.2.1",
     "sirv": "^3.0.2",
-    "vue": "^3.5.32"
+    "vue": "^3.5.40"
   },
   "devDependencies": {
     "@types/express": "ts6.0",
     "@types/node": "ts6.0",
-    "@vitejs/plugin-vue": "^6.0.5",
+    "@vitejs/plugin-vue": "^6.0.8",
     "@vue/tsconfig": "^0.9.1",
     "cross-env": "^10.1.0",
     "typescript": "~6.0.2",
-    "vite": "^8.0.3",
-    "vue-tsc": "^3.2.6"
+    "vite": "^8.2.0",
+    "vue-tsc": "^3.3.9"
   }
 }
